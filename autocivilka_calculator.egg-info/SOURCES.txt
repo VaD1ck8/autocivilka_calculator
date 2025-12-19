@@ -1,0 +1,11 @@
+README.md
+setup.py
+autocivilka/__init__.py
+autocivilka/calculator.py
+autocivilka/coefficients.py
+autocivilka/exceptions.py
+autocivilka_calculator.egg-info/PKG-INFO
+autocivilka_calculator.egg-info/SOURCES.txt
+autocivilka_calculator.egg-info/dependency_links.txt
+autocivilka_calculator.egg-info/top_level.txt
+tests/test_calculator.py
